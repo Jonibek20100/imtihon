@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="div">
+        <h1 style="color: white;">Sign Up</h1>
+        <div class="qator1">
+            <input type="text" class="inp" placeholder="Fist Name">
+            <input class="inp" type="text" placeholder="Last Name">
+        </div> <br> 
+        <div class="qator2">
+            <div class="bio">
+                <input type="text" class="Email" placeholder="Email"> 
+            <input type="text" class="Email" placeholder="Password"> 
+            <input type="text" class="Email" placeholder="confirm Password">
+            </div>
+            <label for="" class="doki">
+                <input type="checkbox" style="margin-left: 50px;" > <p style="color: white;">I Agree with <p style="color: rgb(255, 0, 0);">privacy </p>  <p style="color: rgb(255, 0, 0);">policy</p></p>
+            </label>
+            <button style="border: none; border-radius: 25px; padding: 20px; width: 380px;background-color: rgb(255, 0, 0);color: white;">Sign up</button>
+
+        </div>
+        <div class="divpo">
+            <p>Already have account?  </p> <a href="dars.html"  style="color: rgb(255, 0, 0);">Sign in</a>
+        </div>
+    </div>
+</body>
+
+<style>
+    .divpo{
+        display: flex;
+        gap: 15px;
+    }
+    a{
+        margin-top: 15px;
+        text-decoration: none;
+
+    }
+   .bio {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.bio .Email {
+    width: 350px;
+    font-size: 16px;
+    border: none;
+     border-radius: 15px;
+     padding: 15px; 
+}
+
+
+    .inp{
+        border: none;
+        border-radius: 15px;
+        padding: 15px;
+       width: 160px;
+    }
+    .doki{
+        
+        display: flex;
+        gap: 15px;
+    }
+    body{
+        padding: 100px;
+    margin-left: 28%;
+    }
+    .div{
+        width: 400px;
+        height: 480px;
+        background-color: rgba(4, 7, 47, 0.75);
+        display: flex;
+        flex-direction: column;
+        padding: 25px;
+        border-radius: 25px;
+        box-shadow: 0px 1px 20px rgb(0, 106, 255);
+    }
+</style>
+</html>

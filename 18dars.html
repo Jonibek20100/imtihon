@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dars18</title>
+
+<style>
+  * {
+    box-sizing: border-box;
+    
+  }
+
+  body {
+    align-items: center;
+    background: #f5f7fb;
+  }
+
+  .otp-container {
+    width: 100%;
+    height: 50%;
+    background: #fff;
+    padding: 60px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    margin-top: 20%;
+    
+  }
+
+  h1 {
+    font-size: 24px;
+    color: #1f2b6c;
+    margin-bottom: 10px;
+  }
+
+  p {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 20px;
+  }
+
+  .phone {
+    color: #3b82f6;
+    font-weight: 600;
+  }
+
+  .otp-boxes {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+    
+  }
+
+  .otp-box {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    border: 2px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: 600;
+    color: #1f2937;
+  }
+
+  .otp-box.active {
+    border-color: #60a5fa;
+    background: #eff6ff;
+  }
+
+  .timer {
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 6px;
+  }
+
+
+
+  .max-width{
+  max-width: 500px;
+    margin: auto;
+  }
+  .btn{
+    margin-top: 150px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="max-width">
+    <div class="otp-container">
+  <h1>OTP<br>Verify!</h1>
+
+  <p>
+    Enter 4-digit code we have sent to<br>
+    <span class="phone">+91-123 456 7890</span>
+  </p>
+
+  <div class="otp-boxes">
+    <div class="otp-box active">1</div>
+    <div class="otp-box">2</div>
+    <div class="otp-box">3</div>
+    <div class="otp-box">4</div>
+  </div>
+  <div class="tex">
+    <p style="margin-top: 50px;">Lorem ipsum dolor, sit amet  Dolorum magnam <br>
+         architecto eaque odio!</p>
+  </div>
+  <div class="btn">
+    <a href=""><button style="padding: 15px;width: 350px;border: none;border-radius: 10px;color: #ffffff;background-color: #3b82f6;">Continue</button></a>
+  </div>
+</div>
+</div>
+
+</body>
+</html>
